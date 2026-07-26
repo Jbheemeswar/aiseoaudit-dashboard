@@ -4,7 +4,7 @@ An AI-powered web application that analyzes websites for SEO issues and provides
 
 ## Project Status
 
-This project is being developed as part of the FlyRank Front-end AI Engineering track.
+This project is being developed as part of the FlyRank Front-end AI Engineering track. Initial planning and documentation are in progress, and the README will be expanded as the application is built.
 
 ## Planned Features
 
@@ -17,4 +17,8 @@ This project is being developed as part of the FlyRank Front-end AI Engineering 
 
 ## Tech Stack
 
-The final technology stack will be defined as the project develops.
+- React
+- JavaScript
+- Node.js
+- REST APIs
+- HTML/CSS
